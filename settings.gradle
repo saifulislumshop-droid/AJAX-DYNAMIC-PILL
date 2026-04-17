@@ -1,0 +1,2 @@
+rootProject.name = "HyperIsland"
+include ':app'
